@@ -1,0 +1,7 @@
+easyocr
+uvicorn
+fastapi 
+python-multipart 
+pillow 
+torch 
+opencv-python
