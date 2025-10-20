@@ -20,7 +20,11 @@ import os
 import json
 import random
 from huggingface_hub import login
-login(token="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")
+from dotenv import load_dotenv
+load_dotenv()
+
+api_key = os.getenv("API_KEY")
+login(token=api_key)
 
 app = FastAPI()
 
